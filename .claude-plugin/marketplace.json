@@ -29,6 +29,17 @@
       },
       "source": "./damma-dmbok2",
       "category": "data-management"
+    },
+    {
+      "name": "mermaid",
+      "description": "Especialista na sintaxe de todos os diagramas Mermaid (flowchart, swimlane, sequence, class, state, ER, gantt, C4, mindmap, sankey, xychart, architecture, kanban e demais). Use ao criar, corrigir ou validar qualquer diagrama Mermaid ou erro de parse.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Fábio Novais",
+        "email": "faonovais@gmail.com"
+      },
+      "source": "./mermaid",
+      "category": "productivity"
     }
   ]
 }
